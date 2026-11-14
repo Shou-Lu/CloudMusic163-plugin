@@ -6,6 +6,9 @@ __pycache__/
 venv/
 env/
 
+# 工具缓存
+.ruff_cache/
+
 # 运行时/本地数据（切勿提交）
 netease_login.json
 *.log
