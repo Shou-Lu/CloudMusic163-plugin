@@ -15,9 +15,9 @@ desc: |
 
   仍需一个可访问的网易云 API 服务；本插件可选自动部署。
 version: "1.0.0"
-author: "cloudmusic163"
-social_link: "https://github.com/your-name"
-repo: "https://github.com/your-name/astrbot_cloudmusic163_plugin"
+author: "守禄"
+social_link: "https://github.com/Shou-Lu"
+repo: "https://github.com/Shou-Lu/CloudMusic163-plugin"
 astrbot_version: ">=4.16,<5"
 support_platforms:
   - aiocqhttp

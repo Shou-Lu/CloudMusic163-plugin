@@ -274,6 +274,8 @@ astrbot_cloudmusic163_plugin/
 |:---:|:---:|
 | 插件名 | `astrbot_cloudmusic163_plugin` |
 | 显示名 | 网易云音乐点歌增强版 |
+| 作者 | [守禄](https://github.com/Shou-Lu) |
+| 仓库 | [Shou-Lu/CloudMusic163-plugin](https://github.com/Shou-Lu/CloudMusic163-plugin) |
 | 版本 | 1.0.0 |
 | 许可证 | AGPL-3.0 |
 
