@@ -1,0 +1,4 @@
+# AstrBot 会在安装/启用插件时 pip install 本文件内的依赖。
+# 负责 HTTP 请求与语音转码（imageio-ffmpeg 自带 ffmpeg 二进制，免装系统 ffmpeg）。
+aiohttp>=3.9.0
+imageio-ffmpeg>=0.4.9

@@ -1,0 +1,13 @@
+# ruff 配置：本插件与经典点歌插件保持一致的写法（Dict/Optional 等），
+# 仅启用通用正确性/风格规则，避免与生态既有风格产生大量无意义告警。
+line-length = 110
+target-version = "py310"
+
+[lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = [
+    "E501", # 中文文案较多，行宽不作硬性限制
+]
+
+[lint.isort]
+known-first-party = []

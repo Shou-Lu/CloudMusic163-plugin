@@ -1,0 +1,39 @@
+name: astrbot_cloudmusic163_plugin
+display_name: "网易云音乐点歌增强版"
+short_desc: 点歌/歌单下载 + 后台自动匹配音乐 API + 一键 git 部署 API 后端
+desc: |
+  网易云音乐点歌增强版（CloudMusic163 Enhanced）。
+
+  在经典点歌 / 歌单下载的基础上，新增两大能力：
+  1) 后台自动匹配 music API：内置多源候选（本地端口 + 公开镜像 + 自定义地址），
+     启动与请求失败时自动探活、择优、故障切换，无需手动反复改地址。
+  2) 一键 git 部署音乐 API 后端：自动 git clone（含 gh-proxy 等加速镜像）、
+     安装依赖并拉起 NeteaseCloudMusicApi 服务，随后自动登记为可用 API 源。
+
+  其余能力：多音质自动降级、歌词内嵌、语音 + 文件双通道、点歌/下载会话
+  自动收尾与撤回、扫码登录、网易云链接自动解析、LLM 隔离。
+
+  仍需一个可访问的网易云 API 服务；本插件可选自动部署。
+version: "1.0.0"
+author: "cloudmusic163"
+social_link: "https://github.com/your-name"
+repo: "https://github.com/your-name/astrbot_cloudmusic163_plugin"
+astrbot_version: ">=4.16,<5"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - weixin_oc
+  - telegram
+  - dingtalk
+  - lark
+  - kook
+  - discord
+category: 工具
+tags:
+  - 网易云音乐
+  - 音乐
+  - 点歌
+  - 音频
+  - netease
+  - api
+config: true

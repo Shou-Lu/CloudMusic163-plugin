@@ -1,0 +1,88 @@
+{
+  "api_url": {
+    "type": "string",
+    "label": "主 API 地址（可选）",
+    "description": "固定的网易云 API 地址，如 http://127.0.0.1:3000。留空则完全交给「后台自动匹配」按候选源探测。填写后会作为最高优先级候选。",
+    "default": ""
+  },
+  "auto_match_api": {
+    "type": "bool",
+    "label": "后台自动匹配 API",
+    "description": "开启后，插件启动与请求失败时会自动探测候选 API 源并择优使用，失败自动切换到下一个可用源。",
+    "default": true
+  },
+  "api_sources": {
+    "type": "text",
+    "label": "候选 API 源（每行一个）",
+    "description": "额外候选地址，每行一个，例如：\nhttp://127.0.0.1:3000\nhttp://127.0.0.1:3001\nhttp://your-domain:3000\n会自动与本机默认端口、主 API 地址、公共镜像一起参与探测。",
+    "default": ""
+  },
+  "enable_public_sources": {
+    "type": "bool",
+    "label": "启用公共镜像源兜底",
+    "description": "启用内置的公开网易云 API 镜像作为最后兜底。第三方服务稳定性与安全性无保证，仅建议临时测试使用，生产环境请自建服务。",
+    "default": false
+  },
+  "api_probe_timeout": {
+    "type": "int",
+    "label": "API 探测超时（秒）",
+    "description": "探测单个候选 API 源的健康检查超时时间。",
+    "default": 6
+  },
+  "quality": {
+    "type": "string",
+    "label": "优先音质",
+    "description": "点歌优先获取的音质：jymaster(超清母带) / dolby(杜比全景声) / vivid(臻音全景声) / sky(沉浸环绕声) / jyeffect(高清环绕声) / hires(Hi-Res) / lossless(无损) / exhigh(极高) / higher(较高) / standard(标准)。插件会读取账号 VIP 等级：无 VIP 时自动退回当前账号可获取的最高音质。",
+    "default": "jymaster"
+  },
+  "search_limit": {
+    "type": "int",
+    "label": "搜索结果数量",
+    "description": "搜索歌曲/歌手时抓取的数量；实际抓取不低于「每页显示数量」的 3 倍，确保能翻页，配置更大时按配置抓取。",
+    "default": 30
+  },
+  "page_size": {
+    "type": "int",
+    "label": "每页显示数量",
+    "description": "点歌与下载的歌曲列表每页显示的歌曲数量（列表使用全局编号，翻页指令：p2 或 /p2）。",
+    "default": 10
+  },
+  "max_fetch_songs": {
+    "type": "int",
+    "label": "最大抓取歌曲数",
+    "description": "下载歌单时最多抓取的歌曲数量，上限 1000 首。",
+    "default": 1000
+  },
+  "auto_resolve": {
+    "type": "bool",
+    "label": "自动解析网易云链接",
+    "description": "直接发送 music.163.com / 163cn.tv 等分享链接时，自动识别歌曲并点歌、或识别歌单/专辑进入下载列表。",
+    "default": true
+  },
+  "cookie": {
+    "type": "text",
+    "label": "网易云 Cookie",
+    "secret": true,
+    "description": "网易云音乐 Cookie，可直接使用 /login 指令扫码抓取（推荐）。",
+    "hint": "含账号凭据，请勿泄露；此处置为敏感项，管理面板默认遮罩显示。",
+    "default": ""
+  },
+  "auto_deploy_backend": {
+    "type": "bool",
+    "label": "允许 /163git 自动部署后端",
+    "description": "允许管理员通过 /163git 指令自动 git clone 并启动 NeteaseCloudMusicApi 服务（会执行 git / npm / node，且不执行任何 sudo 与系统级安装）。关闭后 /163git 仅做环境与状态检查。",
+    "default": false
+  },
+  "backend_port": {
+    "type": "int",
+    "label": "后端服务端口",
+    "description": "/163git 部署 NeteaseCloudMusicApi 时使用的端口，默认 3000。若端口已被占用，插件会自动探测并复用已运行的服务。",
+    "default": 3000
+  },
+  "backend_git_mirror": {
+    "type": "string",
+    "label": "后端克隆地址（优先）",
+    "description": "首选克隆地址。默认使用 gh-proxy 加速：https://gh-proxy.com/https://github.com/Binaryify/NeteaseCloudMusicApi.git 。留空则按内置镜像列表依次尝试。",
+    "default": "https://gh-proxy.com/https://github.com/Binaryify/NeteaseCloudMusicApi.git"
+  }
+}
