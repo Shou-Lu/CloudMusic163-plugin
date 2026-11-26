@@ -2,6 +2,12 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 与语义化版本。
 
+## [1.0.1] - 2026-11-27
+
+### 变更
+
+- 插件作者统一为「守禄」，仓库与主页地址同步为 <https://github.com/shou-lu/CloudMusic163-plugin>
+
 ## [1.0.0] - 2026-11-14
 
 ### 新增
